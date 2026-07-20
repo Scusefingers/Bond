@@ -1,0 +1,846 @@
+{
+  "metadata": {
+    "title": "James Bond Narrative Elements Database",
+    "version": "1.0",
+    "purpose": "Atomized, queryable database of narrative, visual, and mechanical elements from Fleming novels and Connery-Dalton films. Enables remix and recombination to generate original Bond stories.",
+    "eras": [
+      "Fleming",
+      "Connery",
+      "Lazenby",
+      "Moore",
+      "Dalton"
+    ],
+    "tones": [
+      "serious",
+      "comedic",
+      "balanced",
+      "gritty",
+      "glamorous"
+    ]
+  },
+  "gadgets_and_accessories": [
+    {
+      "id": "gadget_001",
+      "name": "Aston Martin DB5",
+      "category": "Vehicle",
+      "description": "Specially modified sports car with concealed weapons, ejector seat, and gadgets",
+      "first_appearance": "Goldfinger (1964)",
+      "featured_in": [
+        "Goldfinger",
+        "Thunderball",
+        "Skyfall (cameo)"
+      ],
+      "actor": "Connery",
+      "era": "Connery",
+      "function": "Primary transport, combat platform, escape mechanism",
+      "memorable_moment": "Ejector seat activated to dispose of pursuing vehicle",
+      "style": "Luxury, sophisticated, iconic",
+      "tone": "comedic",
+      "decade_aesthetic": "1960s mod",
+      "location_used": "UK, Europe, exotic"
+    },
+    {
+      "id": "gadget_002",
+      "name": "Walther PPK Pistol",
+      "category": "Weapon",
+      "description": "Standard issue sidearm for MI6 agents. Silenced variant common",
+      "first_appearance": "Dr. No (1962)",
+      "featured_in": [
+        "All films"
+      ],
+      "actor": "All",
+      "era": "All",
+      "function": "Primary weapon, infiltration tool, last resort defense",
+      "memorable_moment": "Silenced assassination in opening or infiltration sequence",
+      "style": "Professional, deadly",
+      "tone": "serious",
+      "decade_aesthetic": "1950s-1980s",
+      "location_used": "Anywhere"
+    },
+    {
+      "id": "gadget_003",
+      "name": "Briefcase with Hidden Compartments",
+      "category": "Accessory",
+      "description": "Leather briefcase containing lock-picking tools, explosives, or communication devices. Appears innocent to casual inspection",
+      "first_appearance": "From Russia with Love (1963)",
+      "featured_in": [
+        "From Russia with Love",
+        "Other Connery films"
+      ],
+      "actor": "Connery",
+      "era": "Connery",
+      "function": "Concealed tool carrier, infiltration aid, dead drop mechanism",
+      "memorable_moment": "Briefcase opened to reveal knife or tools at critical moment",
+      "style": "Professional, functional",
+      "tone": "serious",
+      "decade_aesthetic": "1960s espionage",
+      "location_used": "Airports, hotels, formal settings"
+    },
+    {
+      "id": "gadget_004",
+      "name": "Watch with Hidden Device",
+      "category": "Accessory",
+      "description": "Wristwatch containing tracking device, communication unit, laser, or weapon. Worn openly as innocent accessory",
+      "first_appearance": "Various films",
+      "featured_in": [
+        "Live and Let Die",
+        "Moonraker",
+        "Others"
+      ],
+      "actor": "Moore",
+      "era": "Moore",
+      "function": "Tracking, communication, micro-weapon, gadget deployment",
+      "memorable_moment": "Watch activated to solve critical puzzle or weapon deployment",
+      "style": "Elegant, concealed function",
+      "tone": "comedic",
+      "decade_aesthetic": "1970s-1980s",
+      "location_used": "Worn constantly"
+    },
+    {
+      "id": "gadget_005",
+      "name": "Cigarette Pack Explosive",
+      "category": "Weapon",
+      "description": "Ordinary-looking cigarette pack that detonates on signal or timer. Classic concealment method",
+      "first_appearance": "Multiple Fleming novels",
+      "featured_in": [
+        "Various Connery films",
+        "Referenced across eras"
+      ],
+      "actor": "Connery",
+      "era": "Connery, Moore",
+      "function": "Disguised explosive, distraction device, escape mechanism trigger",
+      "memorable_moment": "Explosive detonated during tense negotiation or escape",
+      "style": "Devious, casual",
+      "tone": "comedic",
+      "decade_aesthetic": "1960s-1970s",
+      "location_used": "Social settings, villain encounters"
+    },
+    {
+      "id": "gadget_006",
+      "name": "Ring with Concealed Weapon",
+      "category": "Accessory",
+      "description": "Signet or fashion ring containing blade, poison capsule, or tracking device. Worn as ordinary jewelry",
+      "first_appearance": "Fleming novels, various films",
+      "featured_in": [
+        "Multiple films across eras"
+      ],
+      "actor": "Multiple",
+      "era": "Various",
+      "function": "Last-resort weapon, poison delivery, identification",
+      "memorable_moment": "Ring activated for surprise close-range solution",
+      "style": "Elegant, deadly",
+      "tone": "serious to comedic",
+      "decade_aesthetic": "Classic espionage",
+      "location_used": "Formal settings, direct encounters"
+    },
+    {
+      "id": "gadget_007",
+      "name": "Jet Pack",
+      "category": "Vehicle",
+      "description": "Personal flying device enabling rapid escape or covert arrival. Fuel-limited but visually spectacular",
+      "first_appearance": "Thunderball (1965)",
+      "featured_in": [
+        "Thunderball"
+      ],
+      "actor": "Connery",
+      "era": "Connery",
+      "function": "Escape mechanism, covert arrival, spectacular action beat",
+      "memorable_moment": "Opening pre-credits sequence escape over gardens",
+      "style": "High-tech, sci-fi",
+      "tone": "comedic",
+      "decade_aesthetic": "1960s sci-fi optimism",
+      "location_used": "Open outdoor areas"
+    }
+  ],
+  "disguises": [
+    {
+      "id": "disguise_001",
+      "type": "Uniform Theft & Impersonation",
+      "description": "Bond steals soldier, guard, or officer uniform to infiltrate secured location",
+      "context": "Infiltration of military or government facility",
+      "example_film": "From Russia with Love",
+      "actor": "Connery",
+      "era": "Connery",
+      "disguise_worn": "Military or security uniform",
+      "reason": "Gain access to restricted area undetected",
+      "discovery_risk": "High - any close interaction exposes deception",
+      "success_rate": "High when executed quickly",
+      "tone": "serious",
+      "decade_aesthetic": "1960s military",
+      "location": "Military base, government building, fortress"
+    },
+    {
+      "id": "disguise_002",
+      "type": "Workman/Tradesman Cover",
+      "description": "Bond poses as plumber, electrician, delivery person, or maintenance worker to access building",
+      "context": "Daytime infiltration of civilian or mixed-use building",
+      "example_film": "Various films",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "disguise_worn": "Work clothes, uniform of trade, tools",
+      "reason": "Access target without arousing suspicion in civilian setting",
+      "discovery_risk": "Medium - requires knowledge of trade or quick extraction",
+      "success_rate": "Medium to High",
+      "tone": "balanced",
+      "decade_aesthetic": "Any era",
+      "location": "Office building, hotel, laboratory"
+    },
+    {
+      "id": "disguise_003",
+      "type": "Priest or Religious Figure",
+      "description": "Bond assumes vestments and role of clergy to gain access and social cover",
+      "context": "Infiltration of religious institution or using clergy as cover in public",
+      "example_film": "Referenced across multiple eras",
+      "actor": "Multiple",
+      "era": "Various",
+      "disguise_worn": "Priestly vestments, collar, prayer book",
+      "reason": "Social acceptance and access, particularly in European Catholic settings",
+      "discovery_risk": "Medium - requires some theological knowledge or quick escape",
+      "success_rate": "High in setting, high risk if prolonged interaction",
+      "tone": "balanced to comedic",
+      "decade_aesthetic": "European, 1960s-1980s",
+      "location": "Church, monastery, religious ceremony"
+    },
+    {
+      "id": "disguise_004",
+      "type": "Local National Cover",
+      "description": "Bond adopts local appearance, accent, and clothing to blend into exotic locale",
+      "context": "Caribbean, Asian, or African location where Western appearance would stand out",
+      "example_film": "Live and Let Die",
+      "actor": "Moore",
+      "era": "Moore",
+      "disguise_worn": "Local clothing, altered appearance, accent/language",
+      "reason": "Blend into local population during reconnaissance or approach to target",
+      "discovery_risk": "High for sustained interaction - accent and cultural knowledge required",
+      "success_rate": "High for brief encounters, diminishes with extended contact",
+      "tone": "balanced",
+      "decade_aesthetic": "1970s-1980s",
+      "location": "Caribbean, Africa, Asia"
+    },
+    {
+      "id": "disguise_005",
+      "type": "Romantic/Social Persona",
+      "description": "Bond adopts false identity for romantic or social infiltration rather than costume change",
+      "context": "Casino, social gathering, luxury resort where appearance is secondary to false name/background",
+      "example_film": "Casino Royale, multiple films",
+      "actor": "Multiple",
+      "era": "All",
+      "disguise_worn": "Formal wear (tuxedo) or vacation clothing appropriate to setting",
+      "reason": "Access social/romantic target, establish false background for infiltration",
+      "discovery_risk": "High - depends entirely on false identity holding up under scrutiny",
+      "success_rate": "High if woman is already interested; compromised if identity checked",
+      "tone": "balanced to comedic",
+      "decade_aesthetic": "All eras",
+      "location": "Casino, resort, social gathering, villain's social circle"
+    }
+  ],
+  "action_sequences": [
+    {
+      "id": "action_001",
+      "type": "Car Chase",
+      "description": "High-speed pursuit through streets, roads, or terrain with collateral damage and narrow escapes",
+      "substeps": [
+        "Initial pursuit initiated",
+        "Bond displays superior driving",
+        "Obstacles created or navigated",
+        "Pursuer eliminated or left behind",
+        "Escape and regrouping"
+      ],
+      "example_film": "Goldfinger, From Russia with Love",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "location_type": "Urban streets, mountain roads, countryside",
+      "difficulty": "High",
+      "spectacle_level": "High",
+      "tone": "comedic to serious",
+      "decade_aesthetic": "1960s: realistic; 1970s-80s: increasingly elaborate",
+      "vehicle_type": "Sports car (Aston Martin iconic), motorcycles, trucks"
+    },
+    {
+      "id": "action_002",
+      "type": "Hand-to-Hand Combat",
+      "description": "Close quarters fight with henchman or villain using martial arts, wrestling, or improvised weapons",
+      "substeps": [
+        "Engagement initiated",
+        "Exchange of blows and blocks",
+        "One combatant gains advantage",
+        "Environmental or weapon use",
+        "Opponent defeated or escaped"
+      ],
+      "example_film": "From Russia with Love (Red Grant fight), multiple",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "location_type": "Train compartment, confined space, open area",
+      "difficulty": "High",
+      "spectacle_level": "Medium",
+      "tone": "serious",
+      "decade_aesthetic": "1960s realistic; increases stylization in later eras",
+      "choreography": "Gritty to balletic depending on era"
+    },
+    {
+      "id": "action_003",
+      "type": "Infiltration & Gun Battle",
+      "description": "Bond enters restricted area (lair, facility, compound) and fights through guards to reach objective or escape",
+      "substeps": [
+        "Entry accomplished (stealth or force)",
+        "Guard engagement begins",
+        "Movement through spaces under fire",
+        "Objective reached or compromised",
+        "Retreat or stand against horde"
+      ],
+      "example_film": "Dr. No, Thunderball, most films climax",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "location_type": "Villain lair, military facility, underground base",
+      "difficulty": "Very High",
+      "spectacle_level": "High",
+      "tone": "serious",
+      "decade_aesthetic": "Increasingly elaborate sets and effects across eras",
+      "guards_count": "10-100+ depending on film"
+    },
+    {
+      "id": "action_004",
+      "type": "Underwater Sequence",
+      "description": "SCUBA diving, underwater combat, or submarine action adding dimension and unique visual element",
+      "substeps": [
+        "Descent and orientation",
+        "Navigation through underwater terrain",
+        "Combat or obstacle encounter",
+        "Time/oxygen pressure",
+        "Ascent and surface"
+      ],
+      "example_film": "Thunderball, The Spy Who Loved Me",
+      "actor": "Connery, Moore",
+      "era": "Connery, Moore",
+      "location_type": "Caribbean reefs, underwater lair, submarine interior",
+      "difficulty": "High",
+      "spectacle_level": "Very High (visually unique)",
+      "tone": "serious to balanced",
+      "decade_aesthetic": "1960s-70s underwater technology and effects",
+      "vehicle_type": "SCUBA gear, miniature submarines, underwater propulsion device"
+    },
+    {
+      "id": "action_005",
+      "type": "Stunt Escape",
+      "description": "Bond escapes through impossible or spectacular physical feat: parachute jump, vehicle crash, environmental use",
+      "substeps": [
+        "Trap or dangerous situation",
+        "Creative solution identified",
+        "Execution with high risk",
+        "Success against odds",
+        "Regrouping/continuation"
+      ],
+      "example_film": "Multiple Moore films, increasing elaboration",
+      "actor": "Moore",
+      "era": "Moore",
+      "location_type": "Cliff edge, building, vehicle, aircraft",
+      "difficulty": "Very High",
+      "spectacle_level": "Very High",
+      "tone": "comedic",
+      "decade_aesthetic": "1970s-80s increasing stunt complexity",
+      "equipment_used": "Parachute, improvised raft, vehicle repurposed"
+    }
+  ],
+  "villain_lairs": [
+    {
+      "id": "lair_001",
+      "name": "Crab Key - Dr. No's Base",
+      "location": "Jamaica",
+      "film": "Dr. No (1962)",
+      "villain": "Dr. Julius No",
+      "actor": "Connery",
+      "era": "Connery",
+      "structure_type": "Island facility, underground base",
+      "description": "Volcanic island with hidden underground laboratory and command center. Accessible via limited routes",
+      "defenses": [
+        "Guard patrols",
+        "Gun emplacements",
+        "Searchlights",
+        "Explosive charges",
+        "Electrified fence sections"
+      ],
+      "interior_design": "High-tech 1960s minimalist, metallic, institutional",
+      "escape_routes": [
+        "Primary: infiltration route reversed",
+        "Secondary: vehicle theft",
+        "Tertiary: environmental catastrophe (flooding, explosion)"
+      ],
+      "tone": "serious",
+      "scale": "Medium",
+      "uniqueness": "Island isolation increases drama and limits escape options"
+    },
+    {
+      "id": "lair_002",
+      "name": "Fort Knox - Goldfinger's Target",
+      "location": "Kentucky, USA",
+      "film": "Goldfinger (1964)",
+      "villain": "Auric Goldfinger",
+      "actor": "Connery",
+      "era": "Connery",
+      "structure_type": "Real military facility infiltrated for planned heist",
+      "description": "Actual US Army Fort Knox. Goldfinger's plan exploits security protocols while posing as security contractor",
+      "defenses": [
+        "Military guards",
+        "Vault doors and locks",
+        "Alarm systems",
+        "Perimeter security"
+      ],
+      "interior_design": "Military institutional, vaults, underground structures",
+      "escape_routes": [
+        "Aircraft capture",
+        "Vehicle theft",
+        "Guard room takeover"
+      ],
+      "tone": "balanced",
+      "scale": "Very Large",
+      "uniqueness": "Real location adds authenticity. Heist logistics central to plot"
+    },
+    {
+      "id": "lair_003",
+      "name": "Blofeld's Volcano Lair",
+      "location": "Japan",
+      "film": "You Only Live Twice (1967)",
+      "villain": "Ernst Stavro Blofeld",
+      "actor": "Connery",
+      "era": "Connery",
+      "structure_type": "Artificial volcanic installation, massive scale",
+      "description": "Enormous hollowed-out volcano containing spacecraft launch facility, living quarters, command center. SPECTRE's ultimate base",
+      "defenses": [
+        "Guard army",
+        "Automated gun systems",
+        "Laser defenses",
+        "Helicopter landing pad with guns",
+        "Atomic reactor",
+        "Multiple exit seals"
+      ],
+      "interior_design": "Industrial sci-fi, enormous central chamber, overhead gantries, spacecraft cradle",
+      "escape_routes": [
+        "Infiltration route reversal through guard elimination",
+        "Spacecraft theft",
+        "Sabotage of reactor → explosion and escape"
+      ],
+      "tone": "comedic to serious",
+      "scale": "Enormous",
+      "uniqueness": "Iconic villain lair, establishes visual template for future bases. Spectacle-driven"
+    },
+    {
+      "id": "lair_004",
+      "name": "Drax Space Station",
+      "location": "Orbit (launched from Venice)",
+      "film": "Moonraker (1979)",
+      "villain": "Hugo Drax",
+      "actor": "Moore",
+      "era": "Moore",
+      "structure_type": "Orbital space station",
+      "description": "Massive space station in orbit from which Drax plans to seed Earth with airborne poison via satellite dispersal",
+      "defenses": [
+        "Guard complement",
+        "Laser defenses",
+        "Zero-gravity environment as weapon",
+        "Spacecraft exterior exposure"
+      ],
+      "interior_design": "Space-age sleek, observation windows, zero-gravity chambers, pristine technology",
+      "escape_routes": [
+        "Shuttle theft",
+        "Satellite weaponization against station",
+        "External EVA suit departure"
+      ],
+      "tone": "comedic",
+      "scale": "Very Large",
+      "uniqueness": "Takes Bond to space. Represents peak Moore-era spectacle. Weightlessness as unique combat element"
+    }
+  ],
+  "infiltration_and_seduction_methods": [
+    {
+      "id": "infiltration_001",
+      "type": "Romantic Seduction",
+      "target": "Woman connected to villain (lover, secretary, operative)",
+      "approach": "Bond establishes romantic interest, creates sense of special connection, isolates target from villain",
+      "setting": "Casino, resort, social gathering, woman's private quarters",
+      "example_film": "Multiple across all eras",
+      "actor": "Multiple",
+      "era": "All",
+      "emotional_risk": "High - woman may have genuine attachment, creating complex moral situation",
+      "information_extracted": "Villain's plans, schedule, security protocols, personal vulnerabilities",
+      "success_factors": [
+        "Woman's existing dissatisfaction with villain",
+        "Bond's charm and apparent genuine interest",
+        "Isolated setting reducing surveillance",
+        "Time pressure on mission"
+      ],
+      "failure_modes": [
+        "Woman's loyalty to villain proven genuine",
+        "Trap revealed: woman was honeypot",
+        "Genuine feelings compromise mission"
+      ],
+      "tone": "balanced",
+      "moral_complexity": "High"
+    },
+    {
+      "id": "infiltration_002",
+      "type": "Professional Identity Infiltration",
+      "target": "Villain's organization or facility",
+      "approach": "Bond assumes false professional identity (arms dealer, business associate, scientist) to gain access",
+      "setting": "Business meeting, facility inspection, negotiation in villain's space",
+      "example_film": "Goldfinger, others",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "emotional_risk": "Low - professional interaction requires minimal emotional investment",
+      "information_extracted": "Organization structure, security protocols, objectives, resources",
+      "success_factors": [
+        "Credible false identity backstopping",
+        "Genuine business interest to villain",
+        "Appropriate technical knowledge",
+        "Confident presentation under scrutiny"
+      ],
+      "failure_modes": [
+        "Identity checked and exposed",
+        "Villain suspicious of too-perfect opportunity",
+        "Technical knowledge gap revealed"
+      ],
+      "tone": "serious",
+      "moral_complexity": "Low"
+    },
+    {
+      "id": "infiltration_003",
+      "type": "Gambling/Social Conquest",
+      "target": "Villain or villain's associate",
+      "approach": "Bond demonstrates superiority at cards/games or social domination, establishing rapport and access",
+      "setting": "Casino, gentlemen's club, social event",
+      "example_film": "Casino Royale, Goldfinger, others",
+      "actor": "Multiple",
+      "era": "All",
+      "emotional_risk": "Medium - social combat can create genuine enmity or respect",
+      "information_extracted": "Psychological profile, vulnerabilities, motivations, resources",
+      "success_factors": [
+        "Gambling skill or legitimate advantage",
+        "Psychological reading of opponent",
+        "Willingness to risk significant sums",
+        "Charm to soften defeat"
+      ],
+      "failure_modes": [
+        "Cheating discovered",
+        "Opponent unimpressed by Bond",
+        "Financial resources depleted"
+      ],
+      "tone": "balanced to comedic",
+      "moral_complexity": "Medium"
+    },
+    {
+      "id": "infiltration_004",
+      "type": "Forced Capture & Interrogation Escape",
+      "target": "Villain's location/interrogation room",
+      "approach": "Allow capture to reach villain's inner sanctum, then escape from within",
+      "setting": "Villain's office or lair's interrogation chamber",
+      "example_film": "Multiple - often climax turning point",
+      "actor": "Multiple",
+      "era": "All",
+      "emotional_risk": "Very High - torture and psychological games with villain",
+      "information_extracted": "Villain's full plan, vulnerabilities, personal motivations, timetable",
+      "success_factors": [
+        "Hidden advantage (ally, concealed tool)",
+        "Psychological manipulation of villain into monologue",
+        "Understanding of lair's security",
+        "Physical resilience to torture"
+      ],
+      "failure_modes": [
+        "Hidden advantage discovered before deployment",
+        "Ally compromised or killed",
+        "Torture more brutal than anticipated"
+      ],
+      "tone": "serious",
+      "moral_complexity": "High - risk of permanent damage, emotional violation"
+    }
+  ],
+  "escape_and_chase_mechanics": [
+    {
+      "id": "escape_001",
+      "type": "Vehicle Chase",
+      "vehicle": "Sports car, motorcycle, truck",
+      "terrain": "Urban streets, mountain roads, countryside",
+      "obstacles": [
+        "Pursuing vehicles",
+        "Pedestrian traffic",
+        "Environmental hazards (water, cliffs)",
+        "Deliberate barriers"
+      ],
+      "example_film": "Multiple across all eras",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "damage_level": "High - collateral destruction common",
+      "escape_success_rate": "High",
+      "tone": "comedic to serious depending on era",
+      "unique_element": "Vehicle modification or driver skill overcomes pursuit"
+    },
+    {
+      "id": "escape_002",
+      "type": "Lair Destruction Chain Reaction",
+      "trigger": "Sabotage, explosion, or structural failure",
+      "progression": [
+        "Initial explosion or collapse",
+        "Secondary failures cascade",
+        "Environment becomes increasingly hostile",
+        "Escape becomes urgent and physical"
+      ],
+      "example_film": "Multiple climaxes across all eras",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "timing_pressure": "Very High - minutes to escape before total collapse",
+      "escape_challenge": "Navigate collapsing structure while evading villain or guards",
+      "tone": "serious to comedic",
+      "iconic_element": "Massive explosion visible from distance as Bond escapes"
+    },
+    {
+      "id": "escape_003",
+      "type": "Aircraft or Helicopter Theft",
+      "vehicle": "Helicopter, small plane, jet",
+      "context": "Escape from landlocked lair or island base",
+      "challenges": [
+        "Aircraft operational requirement knowledge",
+        "Pursuit by armed helicopters",
+        "Fuel limitations",
+        "Altitude navigation"
+      ],
+      "example_film": "Multiple across eras",
+      "actor": "Multiple",
+      "era": "Multiple",
+      "escape_success_rate": "High",
+      "tone": "serious to comedic",
+      "spectacle_level": "Very High"
+    },
+    {
+      "id": "escape_004",
+      "type": "Watercraft or Submarine Escape",
+      "vehicle": "Speedboat, submarine, yacht, diving bell",
+      "context": "Escape from island, coastal, or underwater facility",
+      "challenges": [
+        "Pursuit by naval or underwater craft",
+        "Navigation in limited visibility",
+        "Fuel or oxygen limitations",
+        "Underwater pressure dangers"
+      ],
+      "example_film": "Thunderball, others",
+      "actor": "Connery, Moore",
+      "era": "Connery, Moore",
+      "escape_success_rate": "Medium-High",
+      "tone": "balanced",
+      "spectacle_level": "High (underwater cinematography unique)"
+    }
+  ],
+  "quips_and_dialogue": [
+    {
+      "id": "dialogue_001",
+      "type": "Post-Kill Quip",
+      "context": "After eliminating henchman or escaping danger",
+      "example": "No, Mr. Bond, I expect you to die!",
+      "delivery": "Casual, witty, acknowledging violence with humor",
+      "actor_delivered": "Connery, Moore most famous for this",
+      "era": "All but varies significantly",
+      "tone": "comedic",
+      "function": "Undercuts tension, reasserts Bond's confidence, entertains audience"
+    },
+    {
+      "id": "dialogue_002",
+      "type": "Villain Monologue",
+      "context": "Villain explains plan while Bond is captured or trapped",
+      "example": "You see, Mr. Bond, my plan for world domination is...",
+      "delivery": "Elaborate, theatrical, self-congratulatory",
+      "actor_delivered": "Villain actor",
+      "era": "All",
+      "tone": "serious to comedic",
+      "function": "Exposition delivery, allows audience to understand stakes and villain's psychology, gives Bond time to escape"
+    },
+    {
+      "id": "dialogue_003",
+      "type": "Martini/Drink Order",
+      "context": "Bond ordering his iconic drink, usually in social/casino setting",
+      "example": "Vodka martini, shaken not stirred",
+      "delivery": "Casual sophistication, defining character moment",
+      "actor_delivered": "Connery",
+      "era": "Connery most iconic",
+      "tone": "comedic to sophisticated",
+      "function": "Character definition, audience connection, moment of calm before action"
+    },
+    {
+      "id": "dialogue_004",
+      "type": "M's Skepticism",
+      "context": "M briefing Bond or receiving report of Bond's methods",
+      "example": "Bond, you've exceeded your authority again",
+      "delivery": "Stern but underlying respect",
+      "actor_delivered": "Bernard Lee (M)",
+      "era": "Connery, Moore, early Dalton",
+      "tone": "serious",
+      "function": "Establishes tension between protocol and field reality, humanizes Bond through bureaucratic friction"
+    },
+    {
+      "id": "dialogue_005",
+      "type": "Romantic Banter",
+      "context": "Exchange with woman combining flirtation, mistrust, and genuine chemistry",
+      "example": "I'm still deciding whether to kill you or kiss you",
+      "delivery": "Charged with tension, vulnerability beneath confidence",
+      "actor_delivered": "Multiple actors, particularly Connery",
+      "era": "All",
+      "tone": "balanced",
+      "function": "Develops woman character, creates emotional stakes, foreshadows romantic outcome"
+    }
+  ],
+  "visual_and_style_moments": [
+    {
+      "id": "style_001",
+      "type": "The Tuxedo Scene",
+      "context": "Bond in full formal dress for casino, dinner, or social infiltration",
+      "visual": "Immaculate tuxedo, perfect grooming, confident bearing",
+      "example_film": "All films, particularly iconic in Connery era",
+      "actor": "Multiple",
+      "era": "All",
+      "decade_aesthetic": "All eras - timeless formal wear",
+      "tone": "sophisticated",
+      "function": "Visual shorthand for Bond's sophistication and access to high society. Contrasts with action sequences to emphasize duality"
+    },
+    {
+      "id": "style_002",
+      "type": "Exotic Landscape Arrival",
+      "context": "First cinematographic impression of mission location",
+      "visual": "Aerial shot, establishing wide view, luxury resort or dramatic natural setting",
+      "example_film": "Multiple - opening of Act Two",
+      "actor": "Multiple",
+      "era": "All",
+      "decade_aesthetic": "1960s: realistic location shooting; 1970s-80s: increasingly stylized",
+      "tone": "glamorous to dramatic",
+      "function": "Sets mission stakes visually, establishes scale and beauty of location, creates visual variety"
+    },
+    {
+      "id": "style_003",
+      "type": "Gadget Introduction Moment",
+      "context": "Q presents specialized equipment with deadpan explanation of function",
+      "visual": "Carefully lit gadget, Q's dismissive hand gesture, gadget demonstration",
+      "example_film": "Multiple - Act One",
+      "actor": "Bond actor + Desmond Llewelyn (Q)",
+      "era": "All",
+      "decade_aesthetic": "1960s: sleek modernist; 1970s-80s: increasingly futuristic",
+      "tone": "comedic",
+      "function": "Comic relief, audience anticipation building, foreshadowing how gadget will be used (often differently than intended)"
+    },
+    {
+      "id": "style_004",
+      "type": "Opening Pre-Credits Sequence",
+      "context": "Unrelated action-packed sequence before film proper begins",
+      "visual": "High-stakes action, exotic location, Bond's capability demonstrated, punctuated by quip",
+      "example_film": "All films (established format)",
+      "actor": "Multiple",
+      "era": "All",
+      "decade_aesthetic": "Varies - designed to showcase current era's aesthetic and stunt capability",
+      "tone": "varies from serious to comedic by era",
+      "function": "Audience engagement immediately, establishes tone, demonstrates action capability, builds anticipation for film"
+    },
+    {
+      "id": "style_005",
+      "type": "Title Sequence",
+      "context": "Stylized introduction with theme music, dancing silhouettes, film title",
+      "visual": "Nude or silhouetted figures, geometric patterns, gun barrel imagery, credits overlay",
+      "example_film": "All films (consistent branding)",
+      "actor": "N/A - design element",
+      "era": "All",
+      "decade_aesthetic": "Shifts dramatically by era - 1960s: mod; 1970s-80s: increasingly elaborate and surreal",
+      "tone": "glamorous to abstract",
+      "function": "Brand consistency, aesthetic statement, transition between real-world and Bond film universe"
+    }
+  ],
+  "military_and_officer_class_elements": [
+    {
+      "id": "military_001",
+      "type": "Mess Dinner Scene",
+      "context": "Bond in formal military mess dress surrounded by officers, dignitaries, or villain in similar formal military context",
+      "setting": "Officers' club, military dining room, formal dinner with medals displayed",
+      "visual": "Dress uniforms, medals, formal table setting, hierarchical seating arrangement",
+      "example_film": "Referenced across Connery era particularly",
+      "actor": "Connery",
+      "era": "Connery, Dalton",
+      "tone": "sophisticated, serious undercurrent",
+      "charming_britishness": "Formal courtesy, protocol observation, upper-class ease in elite settings",
+      "function": "Establishes Bond's officer class status and breeding. Allows sophisticated dialogue about duty and honor. Creates false sense of safety before danger"
+    },
+    {
+      "id": "military_002",
+      "type": "Medal and Service References",
+      "context": "Bond's military background referenced, decorations displayed or discussed, service record invoked",
+      "setting": "Briefing room, villain encounter, social situation",
+      "visual": "Medals on uniform, military insignia, formal acknowledgment of rank",
+      "example_film": "Multiple",
+      "actor": "Multiple",
+      "era": "Connery, Lazenby, Dalton",
+      "tone": "serious, occasionally comedic",
+      "charming_britishness": "Understated achievement, service beyond personal ambition, honor system",
+      "function": "Establishes Bond's credibility as military professional. Creates common ground with military contacts. Implies toughness and experience"
+    },
+    {
+      "id": "military_003",
+      "type": "Special Forces Reference",
+      "context": "Bond's special forces background or current affiliation referenced, combat skill attributed to military training",
+      "setting": "Briefing, combat context, skill demonstration",
+      "visual": "Physical capability, tactical thinking, disciplined approach",
+      "example_film": "Multiple",
+      "actor": "Multiple",
+      "era": "All",
+      "tone": "serious",
+      "charming_britishness": "Professional competence, trained elite status, service mindset",
+      "function": "Justifies Bond's combat capability without superhuman framing. Connects to real military professionalism. Creates respect from military contacts"
+    },
+    {
+      "id": "military_004",
+      "type": "Officer Club or Gentlemen's Club",
+      "context": "Bond frequents exclusive club (Blades Club, military club) for meeting, planning, or cover",
+      "setting": "Wood-paneled interior, formal dress required, restricted membership, butler service",
+      "visual": "Leather chairs, fireplaces, formal library, sophisticated bar",
+      "example_film": "Multiple",
+      "actor": "Connery, Moore, Dalton",
+      "era": "All",
+      "tone": "sophisticated, elegant",
+      "charming_britishness": "Upper-class ease, inherited privilege, exclusive access, refined manners",
+      "function": "Establishes Bond's upper-class credentials and social access. Creates private space for sensitive meetings. Represents order and stability before chaos"
+    },
+    {
+      "id": "military_005",
+      "type": "Formal Military Courtesy",
+      "context": "Bond's interaction with military or government officials emphasizes protocol, respect for hierarchy, and professional courtesy",
+      "setting": "Any formal or military setting",
+      "visual": "Bond's respectful bearing, proper address, understanding of rank and protocol",
+      "example_film": "Multiple",
+      "actor": "Multiple",
+      "era": "All",
+      "tone": "serious to balanced",
+      "charming_britishness": "Deference to authority balanced with independent judgment, professional respect, understanding of duty chain",
+      "function": "Establishes Bond as professional operating within system. Demonstrates respect even when defying orders. Creates credibility with establishment figures"
+    },
+    {
+      "id": "military_006",
+      "type": "Duty vs. Personal Desire Conflict",
+      "context": "Bond's military/officer obligation conflicts with personal motivation (revenge, love, ethics)",
+      "setting": "Any setting where Bond must choose between orders and personal conviction",
+      "visual": "Bond's internal conflict shown through dialogue, hesitation, or deliberate rule-breaking",
+      "example_film": "Licence to Kill (Dalton)",
+      "actor": "Lazenby, Dalton",
+      "era": "Lazenby, Dalton",
+      "tone": "serious, emotionally complex",
+      "charming_britishness": "Sense of honor extended beyond military hierarchy to personal ethics",
+      "function": "Humanizes Bond beyond instrument of state. Suggests officer's code includes honor beyond orders. Creates emotional complexity and stakes"
+    },
+    {
+      "id": "military_007",
+      "type": "Intelligence Service Institution",
+      "context": "MI6 established as bureaucratic but essential institution. M as authority figure balancing field operatives against protocol",
+      "setting": "MI6 headquarters, briefing room, secure facilities",
+      "visual": "Institutional formality, secure protocols, maps and intelligence boards, hierarchy visible",
+      "example_film": "All films",
+      "actor": "Multiple",
+      "era": "All",
+      "tone": "serious, occasionally comedic",
+      "charming_britishness": "British institutional stability, chain of command respect, professional intelligence service",
+      "function": "Establishes Bond as representing British interests and professionalism. Creates tension between field reality and bureaucratic expectations. Frames Bond as servant of larger purpose"
+    }
+  ],
+  "templates_and_patterns": {
+    "note": "These serve as reference for new story creation. Existing elements can be mixed, modified, or remixed using any combination of attributes",
+    "example_query": "All gadgets used by Connery era + all disguises from Moore films + all Dalton-era villain lairs + all military officer class elements = new story DNA"
+  }
+}
