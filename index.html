@@ -537,7 +537,7 @@
         async function loadDatabase() {
             const status = document.getElementById('status');
             try {
-                const response = await fetch('https://raw.githubusercontent.com/Scusefingers/Bond/main/bond_database.json');
+                const response = await fetch('https://raw.githubusercontent.com/Scusefingers/Bond/refs/heads/main/bond_database.json');
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 
                 allData = await response.json();
